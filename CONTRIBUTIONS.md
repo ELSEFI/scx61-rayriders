@@ -4,7 +4,7 @@ Replace the `TODO` handles before publishing. The Git history must contain a com
 
 | Member                 | GitHub handle | Owned files / responsibilities                  | Share |
 | ---------------------- | ------------- | ----------------------------------------------- | ----: |
-| Seleem                 | `TODO`        | Ray engine, retry fault tolerance, dependencies |   17% |
+| mohamed ahmed seleem                 | `mohamed123-ui`        | Ray engine, retry fault tolerance, dependencies |   17% |
 | Elashry                | `TODO`        | Serial baseline and run scripts                 |   17% |
 | Zaki                   | `TODO`        | Tests and execution verification                |   17% |
 | Zain                   | `TODO`        | Benchmark harness and timing analysis           |   17% |

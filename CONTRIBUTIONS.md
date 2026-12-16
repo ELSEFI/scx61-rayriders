@@ -8,5 +8,5 @@ Replace the `TODO` handles before publishing. The Git history must contain a com
 | Elashry                | `TODO`        | Serial baseline and run scripts                 |   17% |
 | Zaki                   | `TODO`        | Tests and execution verification                |   17% |
 | Zain                   | `TODO`        | Benchmark harness and timing analysis           |   17% |
-| Mohamed Elsayed Elsefi | `TODO`        | Charts, failure log, screenshots                |   16% |
+| Mohamed Elsayed Elsefi | `ELSEFI`        | Charts, failure log, screenshots                |   16% |
 | Gabr                   | `TODO`        | README, presentation, final coordination        |   16% |

@@ -38,8 +38,7 @@ def estimate_pi_ray(
         if address:
             ray.init(address=address, ignore_reinit_error=True)
         else:
-            ray.init(num_cpus=workers, ignore_reinit_error=True, log_to_driver=False)
-
+            ray.init(address="auto", ignore_reinit_error=True, log_to_driver=False)
     start = time.perf_counter()
 
     base_chunk = total_samples // workers

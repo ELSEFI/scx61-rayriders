@@ -1,6 +1,8 @@
 services:
   ray-head:
     build: .
+    volumes:
+      - ./secrets/ray_auth_token:/root/.ray/auth_token:ro
     container_name: rayriders-head
     hostname: ray-head
     command: ray start --head --node-ip-address=ray-head --port=6379 --dashboard-host=0.0.0.0 --block
@@ -10,16 +12,22 @@ services:
     networks: [raynet]
   ray-worker-1:
     build: .
+    volumes:
+      - ./secrets/ray_auth_token:/root/.ray/auth_token:ro
     depends_on: [ray-head]
     command: ray start --address=ray-head:6379 --num-cpus=1 --block
     networks: [raynet]
   ray-worker-2:
     build: .
+    volumes:
+      - ./secrets/ray_auth_token:/root/.ray/auth_token:ro
     depends_on: [ray-head]
     command: ray start --address=ray-head:6379 --num-cpus=1 --block
     networks: [raynet]
   ray-worker-3:
     build: .
+    volumes:
+      - ./secrets/ray_auth_token:/root/.ray/auth_token:ro
     depends_on: [ray-head]
     command: ray start --address=ray-head:6379 --num-cpus=1 --block
     networks: [raynet]

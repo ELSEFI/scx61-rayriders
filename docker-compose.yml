@@ -1,0 +1,28 @@
+services:
+  ray-head:
+    build: .
+    container_name: rayriders-head
+    hostname: ray-head
+    command: ray start --head --node-ip-address=ray-head --port=6379 --dashboard-host=0.0.0.0 --block
+    ports:
+      - "8265:8265"
+      - "6379:6379"
+    networks: [raynet]
+  ray-worker-1:
+    build: .
+    depends_on: [ray-head]
+    command: ray start --address=ray-head:6379 --num-cpus=1 --block
+    networks: [raynet]
+  ray-worker-2:
+    build: .
+    depends_on: [ray-head]
+    command: ray start --address=ray-head:6379 --num-cpus=1 --block
+    networks: [raynet]
+  ray-worker-3:
+    build: .
+    depends_on: [ray-head]
+    command: ray start --address=ray-head:6379 --num-cpus=1 --block
+    networks: [raynet]
+networks:
+  raynet:
+    driver: bridge

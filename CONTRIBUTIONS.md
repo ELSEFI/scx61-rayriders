@@ -1,0 +1,12 @@
+# Contributions
+
+Replace the `TODO` handles before publishing. The Git history must contain a commit from each member.
+
+| Member                 | GitHub handle | Owned files / responsibilities                  | Share |
+| ---------------------- | ------------- | ----------------------------------------------- | ----: |
+| Seleem                 | `TODO`        | Ray engine, retry fault tolerance, dependencies |   17% |
+| Elashry                | `TODO`        | Serial baseline and run scripts                 |   17% |
+| Zaki                   | `TODO`        | Tests and execution verification                |   17% |
+| Zain                   | `TODO`        | Benchmark harness and timing analysis           |   17% |
+| Mohamed Elsayed Elsefi | `TODO`        | Charts, failure log, screenshots                |   16% |
+| Gabr                   | `TODO`        | README, presentation, final coordination        |   16% |

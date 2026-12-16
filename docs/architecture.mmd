@@ -1,0 +1,10 @@
+flowchart LR
+    A[Driver\npi_ray.py] --> B[Ray Head]
+    B --> C[Worker 1\nMonte Carlo task]
+    B --> D[Worker 2\nMonte Carlo task]
+    B --> E[Worker 3\nMonte Carlo task]
+    C --> F[ObjectRefs + ray.get]
+    D --> F
+    E --> F
+    F --> G[Aggregate hits\npi = 4 * hits / samples]
+    G --> H[Correctness + benchmark reports]
